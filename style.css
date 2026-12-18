@@ -959,13 +959,6 @@ p {
 /* Full-width divider line, inner content aligned to container */
 .footer-bottom {
     border-top: 1px solid var(--border);
-}
-
-.footer-bottom > * {
-    /* no-op: keeps selector valid if wrapper used */
-}
-
-.footer-bottom {
     padding: 22px max(4%, calc((100% - var(--container-width)) / 2));
 
     display: flex;
